@@ -4,7 +4,8 @@ Bonjour bonjour,
 
 Ce Tp tournait autour des interfaces graphiques utilisateur, centré autour de quelques exercices qui présentaient les outils de la librairie kivy. 
 
-[RepositoryPersoDev2](https://github.com/Chicagolil/RepositoryPersoDev2/tree/TP08)
+[RepositoryPersoDev2](https://github.com/Chicagolil/RepositoryPersoDev2/tree/TP08) (Les vidéos se trouvent là bas également)
+
 
 
 Rem : Le fichier TP08.py contient également des notes qui sont hors cadre des exercices de Tp mais normalement c'est pas compliqué de s'y retrouver
@@ -13,7 +14,7 @@ Rem : Le fichier TP08.py contient également des notes qui sont hors cadre des e
 L'ensemble des requêtes de l'exercice 1 sont satisfaites 
 càd : On peut additionner 2 nombres et lire le résultat, et s'il l'un deux n'est pas un chiffre, un message d'erreur s'affiche 
 
-Insérer vidéo du ex n°1
+
 
 ## Exercice n°2 
 L'ensemble des requêtes de l'exercice 2 sont satisfaites 
