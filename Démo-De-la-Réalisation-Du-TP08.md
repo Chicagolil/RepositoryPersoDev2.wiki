@@ -4,6 +4,8 @@ Bonjour bonjour,
 
 Ce Tp tournait autour des interfaces graphiques utilisateur, centré autour de quelques exercices qui présentaient les outils de la librairie kivy. 
 
+TP08.py
+
 Rem : Le fichier TP08.py contient également des notes qui sont hors cadre des exercices de Tp mais normalement c'est pas compliqué de s'y retrouver
 
 ## Exercice n°1
@@ -33,3 +35,4 @@ càd : les buttons sont disposées en grille et changent de couleurs quand on cl
 
 
 
+VIDEO 3
