@@ -26,15 +26,7 @@ Dans le fichier il y deux interfaces différentes pour cet exercice, une qui per
 
 Et pour l'autre l'opération à choisir se fait simplement via des buttons.
 
-VIDEO 1
-
-VIDEO 2
 
 ## Exercice n° 3 
 L'ensemble des requêtes de l'exercice 3 sont satisfaites 
 càd : les buttons sont disposées en grille et changent de couleurs quand on clique dessus
-
-
-
-
-VIDEO 3
