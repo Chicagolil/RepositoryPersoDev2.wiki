@@ -5,5 +5,5 @@ Ce Tp tournait autour des interfaces graphiques utilisateur, centré autour de q
 
 Rem : 
 
-`## Exercise n°1`
+## Exercice n°1
 
