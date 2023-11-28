@@ -1,9 +1,35 @@
 # Interface Graphique Utilisateur
 
 Bonjour bonjour, 
+
 Ce Tp tournait autour des interfaces graphiques utilisateur, centré autour de quelques exercices qui présentaient les outils de la librairie kivy. 
+
+Rem : Le fichier TP08.py contient également des notes qui sont hors cadre des exercices de Tp mais normalement c'est pas compliqué de s'y retrouver
+
+## Exercice n°1
+L'ensemble des requêtes de l'exercice 1 sont satisfaites 
+càd : On peut additionner 2 nombres et lire le résultat, et s'il l'un deux n'est pas un chiffre, un message d'erreur s'affiche 
+
+Insérer vidéo du ex n°1
+
+## Exercice n°2 
+L'ensemble des requêtes de l'exercice 2 sont satisfaites 
+càd : On peut effectuer les quatre opérations de base(mul, div, sum, diff) sur 2 nombres et lire le résultat, et s'il l'un deux n'est pas un chiffre, un message d'erreur s'affiche 
 
 Rem : 
 
-## Exercice n°1
+Dans le fichier il y deux interfaces différentes pour cet exercice, une qui permet de choisir l'opération à effectuer via une checkbox.
+
+Et pour l'autre l'opération à choisir se fait simplement via des buttons.
+
+VIDEO 1
+
+VIDEO 2
+
+## Exercice n° 3 
+L'ensemble des requêtes de l'exercice 3 sont satisfaites 
+càd : les buttons sont disposées en grille et changent de couleurs quand on clique dessus
+
+
+
 
