@@ -4,8 +4,7 @@ Bonjour bonjour,
 
 Ce Tp tournait autour des interfaces graphiques utilisateur, centré autour de quelques exercices qui présentaient les outils de la librairie kivy. 
 
-[RepositoryPersoDev2](https://github.com/Chicagolil/RepositoryPersoDev2/tree/TP08) (Les vidéos se trouvent là bas également)
-
+[RepositoryPersoDev2](https://github.com/Chicagolil/RepositoryPersoDev2/tree/TP08)
 ## Vidéos
 
 https://ephec-my.sharepoint.com/:f:/r/personal/he202305_students_ephec_be/Documents/TLCA?csf=1&web=1&e=A0iRfI
