@@ -6,6 +6,10 @@ Ce Tp tournait autour des interfaces graphiques utilisateur, centré autour de q
 
 [RepositoryPersoDev2](https://github.com/Chicagolil/RepositoryPersoDev2/tree/TP08) (Les vidéos se trouvent là bas également)
 
+## Vidéos
+
+https://ephec-my.sharepoint.com/:f:/r/personal/he202305_students_ephec_be/Documents/TLCA?csf=1&web=1&e=A0iRfI
+
 
 
 Rem : Le fichier TP08.py contient également des notes qui sont hors cadre des exercices de Tp mais normalement c'est pas compliqué de s'y retrouver
