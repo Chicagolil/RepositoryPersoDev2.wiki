@@ -1,3 +1,8 @@
+## Vidéo : 
+
+
+https://ephec-my.sharepoint.com/:f:/r/personal/he202305_students_ephec_be/Documents/TLCA?csf=1&web=1&e=uckl0A
+
 ## Tableau Excel :
 [TestFractionTableau.xlsx](https://github.com/Chicagolil/RepositoryPersoDev2/files/13477600/TestFractionTableau.xlsx)
 
@@ -349,10 +354,6 @@ différentes fautes de frappes dans l'écriture des tests -> un True au lieu d'u
 ## Coverage (librairie coverage): 
 ![TP09_Coverage](https://github.com/Chicagolil/RepositoryPersoDev2/assets/147921049/82c90f8f-53a9-46b9-b17a-560a8ff80416)
 
-## Vidéo Tests : 
-
-
-https://github.com/Chicagolil/RepositoryPersoDev2/assets/147921049/b73c90eb-0ee1-458a-a063-cc4be52ae262
 
 
 
