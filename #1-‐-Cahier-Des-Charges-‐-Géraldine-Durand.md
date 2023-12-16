@@ -3,17 +3,16 @@
 
 **Expérience et Compétences**
 
-En tant que développeuse web full stack avec plus de 10 ans d'expérience, votre expertise dans des technologies variées est un atout majeur pour le projet. Vous n'aurez donc aucune difficulté à comprendre les différents retours qui vous seront fait pendant le développement de ce projet, nous devons nous attendre à une communication fluide et des retours pertinents ce qui est toujours bénéfique. Cela permet de bien comprendre ce qu'il faut pour gérer différents types de sites.
+Géraldine Durand est développeuse web full stack avec plus de 10 ans d'expérience, une expertise dans des technologies variées est un atout majeur pour le projet. L’expérience et les compétences diversifiées acquises au fil des ans permettront une compréhension aisée des différents retours qui seront fournis pendant le développement de ce projet. On peut s'attendre à une communication fluide et à des retours pertinents, ce qui est toujours bénéfique. Cette dynamique favorise une meilleure compréhension des besoins et des attentes, essentielle pour la gestion efficace de différents types de sites.
 
-**Clients et Services**
+**Utilisateurs et Services**
 
-Étant donné votre clientèle qui est composée principalement de petites entreprises, on saisit facilement l'importance de l'efficacité et de la rapidité dans la gestion et la maintenance des sites, surtout au vu du nombre d'hébergeurs de ces sites.
+Les utilisateurs, au cœur de ce projet, sont principalement des petites entreprises issues de divers secteurs. Chacune de ces entreprises possède ses spécificités et exigences uniques. Elles partagent néanmoins un besoin commun : celui d'une présence en ligne fiable, sécurisée et performante. Ces utilisateurs valorisent une interaction personnalisée et des solutions adaptées à leurs besoins individuels, ce qui met en lumière l'importance d'une approche sur mesure pour la gestion et la maintenance de leurs sites. Leur diversité représente à la fois un défi et une opportunité d'innover, en offrant des services de qualité supérieure et adaptés à chaque contexte spécifique
 
-### 2. Problématique Actuelle
 
-**Gestion de Maintenance**
+### 2. Objectif du client
 
-On observe une grosse perte de temps du fait que les sites soient hébergés sur des plates-formes différentes. Donc le défi serait de vous libérer du temps de maintenance afin que vous poussiez consacrer plus de temps sur l'aspect développement de votre carrière
+Les objectifs du client en matière de gestion de maintenance se focalisent sur l'efficacité et l'optimisation des ressources. Actuellement, la diversité des plateformes d'hébergement entraîne une perte de temps considérable. L'ambition est de simplifier cette gestion en centralisant la maintenance sur une seule application graphique. Cette centralisation permettra non seulement de réduire le temps consacré à la maintenance, mais aussi d'offrir une vue d'ensemble plus claire et un contrôle amélioré sur l'ensemble des sites. En conséquence, le client pourra davantage se concentrer sur le développement de son activité, tout en bénéficiant d'un processus de maintenance simplifié et plus efficient.
 
 ### 3. Besoin de Développement / Fonctionnalités à implémenter
 
@@ -35,18 +34,30 @@ Historique des Performances : La conservation d'un historique de performance pou
 
 Système de Notification : Un système de notification en temps réel pour informer immédiatement en cas de problèmes.
 
-### 4. Langage le plus ergonomique 
+### 4. Langage utilisé 
 
 **Python**
 
-Pour vous faciliter la vie lors d'éventuelles maintenance futures, le choix du langage python en tant que langage du développement du projet semble idéal étant donné votre historique. 
+Le choix de Python comme langage de développement pour ce projet est déterminé par la familiarité et l'expertise du client avec ce langage. Cette décision vise à faciliter la gestion des maintenances futures, permettant une intervention rapide et efficace. De plus Python est reconnu pour sa flexibilité et sa facilité d'utilisation, il se donc prête idéalement à ce projet, il assure une maintenance simplifiée et une adaptabilité aux besoins changeants.
 
 
 ### 5. Gestion du Projet
 
 **Méthodologie et Suivi**
 
-Méthodologie de Gestion : Le plus idéal étant donné le contexte dans le quel on est, ça serait d'opter pour une métrologie qui repose sur l'agile, en effet la flexibilité et les livraisons itératives de cette méthodologie combinés expérience minimise tout le risque d'incompréhensions / d'ambiguïtés liés à ce projet.
+Pour la gestion du projet, une approche Agile sera adoptée, axée sur la flexibilité et l'adaptabilité. Cette méthodologie implique des réunions régulières et des démonstrations périodiques du travail en cours. Les étapes clés du projet comprendront :
+
+Planification Initiale : Définir les objectifs et le périmètre du projet.
+
+Sprints : Des cycles de développement courts (typiquement 2-4 semaines) au cours desquels des fonctionnalités spécifiques seront développées et testées.
+
+Réunions Hebdomadaires : Pour évaluer l'avancement et ajuster les priorités si nécessaire.
+
+Démonstrations de Fin de Sprint : Présentation des fonctionnalités développées pour recueillir des retours et suggestions.
+
+Révisions et Adaptations : Basées sur les feedbacks, les ajustements nécessaires seront apportés pour les prochains sprints.
+
+Ce processus permettra non seulement de maintenir une communication constante mais aussi d'assurer que le projet évolue en alignement avec les besoins et attentes de la cliente.
 
 ### 6. Contraintes du Projet
 
@@ -57,9 +68,3 @@ Configuration Diversifiée : La diversité des types de sites implique des confi
 **Gestion des Notifications Hors des Heures de Travail**
 
 Réactivité 24/7 : Discuter des modalités de gestion des notifications en dehors des heures de travail habituelles pour assurer une réactivité continue en cas de problèmes.
-
-### Discussion et Suivi
-
-Pour le bon déroulement du projet, je propose un entretien supplémentaire pour discuter de vos besoins spécifiques plus en profondeur, établir une feuille de route pour le projet, et détailler davantage la gestion du projet et les contraintes potentielles. Au cours de cet entretien, nous pouvons aborder plus en détail chaque fonctionnalité, définir des scénarios d'utilisation et peut-être discuter aussi un peu de l'aspect graphique du projet.
-
-Je suis disponible quand vous le souhaitez pour un appel téléphonique ou une vidéoconférence. Merci de me faire savoir quand cela pourrait vous convenir.
