@@ -68,3 +68,11 @@ Configuration Diversifiée : La diversité des types de sites implique des confi
 **Gestion des Notifications Hors des Heures de Travail**
 
 Réactivité 24/7 : Discuter des modalités de gestion des notifications en dehors des heures de travail habituelles pour assurer une réactivité continue en cas de problèmes.
+
+
+### 7.MVP 
+
+Prérequis : Installer Flask et Requests avec pip install Flask requests.
+
+
+
